@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8905adcba5c0490197750859a60351ee" Name="Diagram1">
+        <EntityTypeShape EntityType="LeasingDBModel.Clients" Width="1.5" PointX="5.25" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.ContractEquipment" Width="1.5" PointX="9.75" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Departments" Width="1.5" PointX="3" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Employees" Width="1.5" PointX="5.25" PointY="1.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Equipment" Width="1.5" PointX="7.5" PointY="10.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.LeaseContracts" Width="1.5" PointX="7.5" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Payments" Width="1.5" PointX="9.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.PaymentSchedule" Width="1.5" PointX="9.75" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Roles" Width="1.5" PointX="0.75" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.StatisticsReports" Width="1.5" PointX="7.5" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Statuses" Width="1.5" PointX="5.25" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Suppliers" Width="1.5" PointX="5.25" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.sysdiagrams" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Taxes" Width="1.5" PointX="7.5" PointY="14.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="LeasingDBModel.Users" Width="1.5" PointX="3" PointY="6.25" IsExpanded="true" />
+        <AssociationConnector Association="LeasingDBModel.FK_Clients_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_LeaseContracts_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_ContractEquipment_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_ContractEquipment_LeaseContracts" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Employees_Departments" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Employees_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_LeaseContracts_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_StatisticsReports_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Equipment_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Equipment_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Payments_LeaseContracts" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_PaymentSchedule_LeaseContracts" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Users_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="LeasingDBModel.FK_Taxes_Statuses" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="LeasingDBModel.LoginHistory" Width="1.5" PointX="0.75" PointY="9.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

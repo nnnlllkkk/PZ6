@@ -1,0 +1,47 @@
+﻿<Page x:Class="PZ6.Pages.Autho"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PZ6.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Autho" Background="White">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="260"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="260"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Логин:" Padding="2,0,0,0" Margin="0,4,0,2"/>
+            <TextBox x:Name="tbLogin" Width="260" Margin="0,0,0,8"/>
+
+            <TextBlock Text="Пароль:" Padding="2,0,0,0" Margin="0,4,0,2"/>
+            <PasswordBox x:Name="pbPassword" Width="260" Margin="0,0,0,4"/>
+            <TextBox x:Name="tbPasswordVisible" Width="260" Margin="0,0,0,4" Visibility="Collapsed"/>
+            <CheckBox x:Name="chkShowPassword" Content="Показать пароль" Margin="0,0,0,8"
+                      Checked="chkShowPassword_Checked" Unchecked="chkShowPassword_Unchecked"/>
+
+            <TextBlock x:Name="tblCaptcha" Text="Капча:" Padding="2,0,0,0" Margin="0,4,0,2" Visibility="Collapsed"/>
+            <StackPanel x:Name="pnlCaptcha" Orientation="Horizontal" Margin="0,0,0,6" Visibility="Collapsed">
+                <TextBox x:Name="tbCaptcha" Width="155" Margin="0,0,5,0"/>
+                <Button x:Name="btnRefreshCaptcha" Content="Обновить" Width="100" Height="28" Margin="0"
+                        Click="btnRefreshCaptcha_Click"/>
+            </StackPanel>
+
+            <TextBlock x:Name="tblAttemptsWarning" Foreground="#FFB00020" FontWeight="SemiBold"
+                       TextWrapping="Wrap" Width="260" Margin="0,2,0,4" Visibility="Collapsed"/>
+
+            <TextBlock x:Name="tblLockoutTimer" Foreground="#FFB00020" FontWeight="Bold"
+                       TextWrapping="Wrap" Width="260" Margin="0,4,0,6" Visibility="Collapsed"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                <Button x:Name="btnEnterGuest" Content="Войти как гость" Width="135" Margin="0,0,8,0" Click="btnEnterGuest_Click"/>
+                <Button x:Name="btnEnter" Content="Войти" Width="117" Margin="0" Click="btnEnter_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>
+    
